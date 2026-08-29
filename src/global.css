@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 33% 97%;
+    --foreground: 340 14% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 340 14% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 340 14% 20%;
+    --primary: 342 42% 52%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 30 30% 93%;
+    --secondary-foreground: 342 42% 40%;
+    --muted: 340 16% 94%;
+    --muted-foreground: 340 10% 44%;
+    --accent: 18 72% 62%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 350 62% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 340 16% 90%;
+    --input: 340 16% 90%;
+    --ring: 342 42% 52%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 340 14% 10%;
+    --foreground: 30 20% 95%;
+    --card: 340 12% 14%;
+    --card-foreground: 30 20% 95%;
+    --popover: 340 12% 14%;
+    --popover-foreground: 30 20% 95%;
+    --primary: 342 45% 62%;
+    --primary-foreground: 340 14% 12%;
+    --secondary: 340 12% 18%;
+    --secondary-foreground: 30 20% 95%;
+    --muted: 340 12% 18%;
+    --muted-foreground: 340 10% 66%;
+    --accent: 18 60% 58%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 350 55% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 340 12% 22%;
+    --input: 340 12% 22%;
+    --ring: 342 45% 62%;
+  }
+}
+
+/* 全局排版优化：抗锯齿、柔和易读的字间距与行高，降低视觉疲劳 */
+@layer base {
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  html,
+  body,
+  #root {
+    font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+      'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
+    letter-spacing: 0.2px;
+  }
+}
